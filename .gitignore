@@ -1,0 +1,7 @@
+build/
+*.o
+*.d
+*.bin
+*.dsk
+kernel.asm
+kernel.sym
